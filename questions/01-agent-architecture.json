@@ -1,0 +1,19 @@
+{
+  "title": "Agent 与多智能体",
+  "questions": [
+    "什么是通用 Agent（如 Manus）？这类通用 Agent 一般分为哪几层功能？",
+    "什么是多智能体（Multi-Agent）架构？",
+    "为什么需要多 Agent？什么场景下需要多 Agent 架构？",
+    "单个 Agent 也可以分配多个职能，为什么还需要多 Agent？多 Agent 主要解决什么问题？",
+    "你构建过多智能体架构吗？多个 Agent 之间如何协作与通信？",
+    "多智能体系统中，如何根据条件动态路由、分配任务分支？",
+    "Agent 调用工具（Tool Calling）失败时怎么处理？",
+    "AG-UI 协议实现动态渲染表单/卡片的整体流程是怎样的？",
+    "后端流式推送协议数据时，前端如何边接收边流式渲染？",
+    "什么是 Agent Harness？它在智能体系统中承担什么角色？",
+    "LangChain / LangGraph 主要用到了哪些 AI 技术？",
+    "为什么选择 LangChain / LangGraph？选型依据是什么？",
+    "LangChain 不同版本和模块（langchain-core / langchain-community / LangGraph）之间有什么区别？",
+    "项目中的“抽象通用 AI 能力模块”具体做了什么？"
+  ]
+}
